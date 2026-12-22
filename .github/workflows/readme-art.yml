@@ -1,0 +1,52 @@
+name: README art
+
+on:
+  schedule:
+    - cron: "17 18 * * *" # 00:17 in Dhaka
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/draw.mjs
+      - .github/workflows/readme-art.yml
+
+permissions:
+  contents: write
+
+concurrency: readme-art
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Install the drawing tools
+        run: >-
+          npm install --no-save --no-package-lock --ignore-scripts --no-audit --no-fund
+          opentype.js@2.0.2
+          @fontsource/shantell-sans@5.3.1
+          @fontsource/hanken-grotesk@5.3.1
+          @iconify-json/skill-icons@1.2.4
+          generate-snake-animation@3.5.0
+      - name: Draw the header, buttons, icons and city
+        run: node scripts/draw.mjs
+      - name: Draw the snake
+        run: >-
+          npx --no-install generate-snake-animation
+          --github_user="$GITHUB_REPOSITORY_OWNER"
+          --output="assets/snake-dark.svg?color_snake=%23ffd02e&color_dots=%23161b22,%2317317f,%231a47c9,%234f7bff,%23a9c0ff"
+          --output="assets/snake-light.svg?color_snake=%23f5a800&color_dots=%23ebedf0,%23b9caff,%237d9dff,%233c66ea,%231a3aa8"
+      - name: Commit what changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh README art"
+          git push
