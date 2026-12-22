@@ -1,56 +1,36 @@
-![Hasibul Hossain Shanto Banner](https://raw.githubusercontent.com/hasibul-hossain1/hasibul-hossain1/main/banner2.png)
+<img src="assets/header.svg" width="100%" alt="Hand me a rough idea. I'll hand you back a working product. Hasibul Hossain, full-stack developer, web and mobile.">
 
+### What do you need?
 
-# Hi there 👋, I'm Hasibul Hossain 
-### Full Stack Developer | Shipping Real-World Web Applications
+Pick one. WhatsApp opens with your first line already written. [Email](mailto:hasibul.hossain.dev@gmail.com) and [LinkedIn](https://www.linkedin.com/in/hasibul-hossain1/) work too.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Building+products%2C+not+just+pages.;Code+today.+Impact+tomorrow.;Turning+ideas+into+real+software.;One+commit+closer+to+the+goal.;Shipping+fast.+Breaking+less.)](https://git.io/typing-svg)
+<a href="https://wa.me/8801701084479?text=Hi%20Hasibul%2C%20I%20have%20a%20rough%20idea%20for%20a%20web%20app%3A%20"><img src="assets/btn-web.svg" width="200" alt="A web app"></a>
+<a href="https://wa.me/8801701084479?text=Hi%20Hasibul%2C%20I%20have%20a%20rough%20idea%20for%20a%20mobile%20app%3A%20"><img src="assets/btn-mobile.svg" width="200" alt="A mobile app"></a>
+<a href="https://wa.me/8801701084479?text=Hi%20Hasibul%2C%20I%20have%20a%20rough%20idea%20for%20a%20desktop%20app%3A%20"><img src="assets/btn-desktop.svg" width="200" alt="A desktop app"></a>
+<a href="https://wa.me/8801701084479?text=Hi%20Hasibul%2C%20we%27re%20looking%20for%20a%20developer.%20The%20role%20is%3A%20"><img src="assets/btn-developer.svg" width="200" alt="A developer"></a>
 
----
-## 👨‍💻 About Me  
-I'm a Full Stack Developer from Bangladesh who loves building 
-real-world web applications. I focus on clean architecture, 
-intuitive UIs, and scalable backends. 
-Always learning new technologies, always shipping real products.
+<br>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg">
+  <img src="assets/city-light.svg" width="100%" alt="My last 12 months on GitHub as a city. Each building is one day. The taller it is, the busier the day.">
+</picture>
 
-## 🚀 What I'm Up To
-- 🔭 Currently building and shipping full-stack web applications  
-- 🌱 Always exploring new tools, frameworks, and better ways to build  
-- 💬 Ask me about **JavaScript**, **React**, **Node.js**, **PostgreSQL**, or **Prisma**  
-- ⚡ Fun fact: I believe the best stack is the one that solves the problem
+<details>
+<summary><b>See what I work with</b></summary>
+<br>
 
----
+<img src="assets/tools.svg" width="100%" alt="TypeScript, React, Next.js, Redux, Tailwind CSS, Electron, Node.js, NestJS, Express, PostgreSQL, MongoDB, Prisma">
 
-## 🛠️ Technologies & Tools  
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=000) 
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=000) 
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js&logoColor=fff)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=fff) 
-![Redux](https://img.shields.io/badge/-Redux-764ABC?style=flat&logo=redux&logoColor=fff)
-![Express.js](https://img.shields.io/badge/-Express-000000?style=flat&logo=express&logoColor=fff) 
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=fff) 
-![RTK Query](https://img.shields.io/badge/-RTK%20Query-764ABC?style=flat&logo=redux&logoColor=fff)
-![Mongoose](https://img.shields.io/badge/-Mongoose-880000?style=flat&logo=mongoose&logoColor=fff)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=fff)
-![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat&logo=prisma&logoColor=fff)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat&logo=firebase&logoColor=000) 
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=fff) 
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3) 
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=fff) 
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)
+</details>
 
----
+<details>
+<summary><b>Feed the snake</b></summary>
+<br>
 
-## 📈 GitHub Stats  
-[![GitHub Streak](https://streak-stats.demolab.com?user=hasibul-hossain1&theme=transparent&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <img src="assets/snake-light.svg" width="100%" alt="A snake eating my GitHub contributions from the last 12 months">
+</picture>
 
----
-
-## 📫 Let's Connect  
-- 💻 GitHub: [Link](https://github.com/hasibul-hossain1)  
-- 🌐 Linkedin: [Link](https://www.linkedin.com/in/hasibul-hossain1/)
-- 📞 WhatsApp: [Link](https://wa.me/8801701084479)  
-
-> **Let’s build something amazing together! 🚀**
+</details>
