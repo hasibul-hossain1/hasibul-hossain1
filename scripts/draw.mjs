@@ -168,6 +168,10 @@ const drawCity = (days, theme) => {
   const unit = Math.min(3.5, 101 / Math.max(busiest.count, 1));
   let streak = 0, run = 0;
   for (const d of days) streak = Math.max(streak, (run = d.count ? run + 1 : 0));
+  // Current streak: days in a row up to today. A quiet today doesn't break it yet, so count back from yesterday.
+  let now = 0;
+  for (let i = days.length - 1 - (days.at(-1)?.count ? 0 : 1); i >= 0 && days[i].count; i--) now++;
+  const dayWord = (n) => `${n} day${n === 1 ? "" : "s"}`;
 
   const g = 0.13, weeks = new Map();
   for (const { week: i, day: j, date, count } of days) {
@@ -187,8 +191,9 @@ const drawCity = (days, theme) => {
     + text(bold, `Busiest day: ${busiest.count}`, 15, x + 20 * side, y - 33, ink, anchor)
     + text(plain, format(busiest.date, { day: "numeric", month: "long", year: "numeric" }), 14, x + 20 * side, y - 15, soft, anchor);
   const words = text(bold, "My last 12 months", 36, 24, 52, ink) + text(plain, "Each building is one day. The taller it is, the busier the day.", 18, 25, 82, soft)
-    + text(bold, total.toLocaleString("en-US"), 34, 468, 392, ink) + text(plain, "contributions", 16, 469, 415, soft)
-    + text(bold, `${streak} day${streak === 1 ? "" : "s"}`, 34, 662, 392, ink) + text(plain, "longest streak", 16, 663, 415, soft);
+    + text(bold, total.toLocaleString("en-US"), 34, 274, 392, ink) + text(plain, "contributions", 16, 275, 415, soft)
+    + text(bold, dayWord(now), 34, 468, 392, ink) + text(plain, "current streak", 16, 469, 415, soft)
+    + text(bold, dayWord(streak), 34, 662, 392, ink) + text(plain, "longest streak", 16, 663, 415, soft);
   return save(`city-${theme}`, 846, 436, "My last 12 months on GitHub as a city", words + city + months + flag,
     ".w{animation:r .55s cubic-bezier(.2,.8,.3,1) both}.l{animation:b 1.8s steps(2,jump-none) infinite}@keyframes r{from{opacity:0;transform:translateY(16px)}}@keyframes b{0%{opacity:1}to{opacity:.15}}" + calm);
 };
